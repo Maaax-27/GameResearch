@@ -39,6 +39,13 @@ game_research/
 
 Codex 是你的 AI 调研助手，可以回答你关于模板、术语、调研方法的各种问题。
 
+方法一：进入官网下载：https://developers.openai.com/codex/app/
+1. 进入官网后下滑页面，找到Download for macOS
+2. 下载好后双击codex.dmg
+3. 将codex图标拖动到application中，即可完成安装
+4. 安装完成后dmg文件可以删除
+
+方法二：
 1. 打开 Mac 的 **终端**（Terminal）
    - 方法：按 `Cmd + 空格` 打开 Spotlight 搜索，输入 `Terminal`，回车
 2. 在终端中粘贴以下命令并回车：
