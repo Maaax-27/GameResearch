@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 原始 PDF（已转换为 Markdown）
+*.pdf
